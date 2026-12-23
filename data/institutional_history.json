@@ -1,5 +1,307 @@
 {
   "days": {
+    "2026-12-23": {
+      "6944": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "6196": {
+        "net_shares": -22000,
+        "buy_shares": 12000,
+        "sell_shares": 34000,
+        "market": "TWSE"
+      },
+      "6139": {
+        "net_shares": 381000,
+        "buy_shares": 381000,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "6691": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "3583": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "2467": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "6937": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "2464": {
+        "net_shares": 22000,
+        "buy_shares": 22000,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "3563": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "2493": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "8021": {
+        "net_shares": -1500000,
+        "buy_shares": 0,
+        "sell_shares": 1500000,
+        "market": "TWSE"
+      },
+      "3167": {
+        "net_shares": -363000,
+        "buy_shares": 37000,
+        "sell_shares": 400000,
+        "market": "TWSE"
+      },
+      "3055": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "3037": {
+        "net_shares": -3417363,
+        "buy_shares": 16637,
+        "sell_shares": 3434000,
+        "market": "TWSE"
+      },
+      "3189": {
+        "net_shares": -2238000,
+        "buy_shares": 404000,
+        "sell_shares": 2642000,
+        "market": "TWSE"
+      },
+      "4958": {
+        "net_shares": -1095688,
+        "buy_shares": 91312,
+        "sell_shares": 1187000,
+        "market": "TWSE"
+      },
+      "2368": {
+        "net_shares": -396541,
+        "buy_shares": 5466,
+        "sell_shares": 402007,
+        "market": "TWSE"
+      },
+      "2308": {
+        "net_shares": -142079,
+        "buy_shares": 123921,
+        "sell_shares": 266000,
+        "market": "TWSE"
+      },
+      "6781": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "6715": {
+        "net_shares": -221000,
+        "buy_shares": 0,
+        "sell_shares": 221000,
+        "market": "TWSE"
+      },
+      "2455": {
+        "net_shares": -328000,
+        "buy_shares": 700000,
+        "sell_shares": 1028000,
+        "market": "TWSE"
+      },
+      "2345": {
+        "net_shares": -1853940,
+        "buy_shares": 123060,
+        "sell_shares": 1977000,
+        "market": "TWSE"
+      },
+      "6285": {
+        "net_shares": 3923000,
+        "buy_shares": 3932000,
+        "sell_shares": 9000,
+        "market": "TWSE"
+      },
+      "2327": {
+        "net_shares": -1534540,
+        "buy_shares": 13460,
+        "sell_shares": 1548000,
+        "market": "TWSE"
+      },
+      "2492": {
+        "net_shares": -1000,
+        "buy_shares": 0,
+        "sell_shares": 1000,
+        "market": "TWSE"
+      },
+      "3026": {
+        "net_shares": -340000,
+        "buy_shares": 30000,
+        "sell_shares": 370000,
+        "market": "TWSE"
+      },
+      "2472": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "6449": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "2481": {
+        "net_shares": -1550000,
+        "buy_shares": 0,
+        "sell_shares": 1550000,
+        "market": "TWSE"
+      },
+      "8261": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "6719": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "6415": {
+        "net_shares": 1000,
+        "buy_shares": 1000,
+        "sell_shares": 0,
+        "market": "TWSE"
+      },
+      "3131": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "6640": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "6187": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "3455": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "6664": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "8027": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "3211": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "4931": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "3081": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "4991": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "3105": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "4971": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "6173": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "3357": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "8042": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "5425": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "3675": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      },
+      "6138": {
+        "net_shares": 0,
+        "buy_shares": 0,
+        "sell_shares": 0,
+        "market": "TPEx"
+      }
+    },
     "2026-12-22": {
       "6944": {
         "net_shares": 0,
@@ -192,114 +494,6 @@
         "buy_shares": 387000,
         "sell_shares": 0,
         "market": "TWSE"
-      },
-      "3131": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "6640": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "6187": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "3455": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "6664": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "8027": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "3211": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "4931": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "3081": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "4991": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "3105": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "4971": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "6173": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "3357": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "8042": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "5425": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "3675": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
-      },
-      "6138": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TPEx"
       }
     },
     "2026-12-21": {
@@ -3791,200 +3985,6 @@
         "net_shares": 2000,
         "buy_shares": 2000,
         "sell_shares": 0,
-        "market": "TWSE"
-      }
-    },
-    "2026-11-25": {
-      "6944": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "6196": {
-        "net_shares": 5000,
-        "buy_shares": 5000,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "6139": {
-        "net_shares": 91933,
-        "buy_shares": 95000,
-        "sell_shares": 3067,
-        "market": "TWSE"
-      },
-      "6691": {
-        "net_shares": 158000,
-        "buy_shares": 159000,
-        "sell_shares": 1000,
-        "market": "TWSE"
-      },
-      "3583": {
-        "net_shares": -89000,
-        "buy_shares": 0,
-        "sell_shares": 89000,
-        "market": "TWSE"
-      },
-      "2467": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "6937": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "2464": {
-        "net_shares": 145000,
-        "buy_shares": 145000,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "3563": {
-        "net_shares": 1000,
-        "buy_shares": 1000,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "2493": {
-        "net_shares": 3000,
-        "buy_shares": 3000,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "8021": {
-        "net_shares": -1201000,
-        "buy_shares": 0,
-        "sell_shares": 1201000,
-        "market": "TWSE"
-      },
-      "3167": {
-        "net_shares": 8200,
-        "buy_shares": 52000,
-        "sell_shares": 43800,
-        "market": "TWSE"
-      },
-      "3055": {
-        "net_shares": 1000,
-        "buy_shares": 1000,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "3037": {
-        "net_shares": 546332,
-        "buy_shares": 1722000,
-        "sell_shares": 1175668,
-        "market": "TWSE"
-      },
-      "3189": {
-        "net_shares": 407865,
-        "buy_shares": 563000,
-        "sell_shares": 155135,
-        "market": "TWSE"
-      },
-      "4958": {
-        "net_shares": 2728839,
-        "buy_shares": 2736000,
-        "sell_shares": 7161,
-        "market": "TWSE"
-      },
-      "2368": {
-        "net_shares": 2010534,
-        "buy_shares": 2097000,
-        "sell_shares": 86466,
-        "market": "TWSE"
-      },
-      "2308": {
-        "net_shares": 1803591,
-        "buy_shares": 1908888,
-        "sell_shares": 105297,
-        "market": "TWSE"
-      },
-      "6781": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "6715": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "2455": {
-        "net_shares": -231000,
-        "buy_shares": 80000,
-        "sell_shares": 311000,
-        "market": "TWSE"
-      },
-      "2345": {
-        "net_shares": 1507326,
-        "buy_shares": 1509000,
-        "sell_shares": 1674,
-        "market": "TWSE"
-      },
-      "6285": {
-        "net_shares": 170845,
-        "buy_shares": 183000,
-        "sell_shares": 12155,
-        "market": "TWSE"
-      },
-      "2327": {
-        "net_shares": -1140814,
-        "buy_shares": 32000,
-        "sell_shares": 1172814,
-        "market": "TWSE"
-      },
-      "2492": {
-        "net_shares": -286000,
-        "buy_shares": 2000,
-        "sell_shares": 288000,
-        "market": "TWSE"
-      },
-      "3026": {
-        "net_shares": -733000,
-        "buy_shares": 44000,
-        "sell_shares": 777000,
-        "market": "TWSE"
-      },
-      "2472": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "6449": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "2481": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "8261": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "6719": {
-        "net_shares": 0,
-        "buy_shares": 0,
-        "sell_shares": 0,
-        "market": "TWSE"
-      },
-      "6415": {
-        "net_shares": -115000,
-        "buy_shares": 35000,
-        "sell_shares": 150000,
         "market": "TWSE"
       }
     }
